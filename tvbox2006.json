@@ -1,0 +1,33 @@
+{
+    "urls": [
+        {
+            "url": "http://fty.xxooo.cf/tv",
+            "name": "🚀4-饭太硬推荐"
+        },
+        {
+            "url": "http://www.饭太硬.cc/tv",
+            "name": "🚀2-饭太硬推荐"
+        },
+        {
+            "url": "http://www.饭太硬.net/tv",
+            "name": "🚀3-小饭太硬备用"
+        },
+
+        {
+            "url": "https://raw.giteeusercontent.com/gaoops404/tvbox-config/raw/main/tvbox.json",
+            "name": "🚀2-课程"
+        },
+
+         {
+            "url": "http://tv.nxog.top/m/",
+            "name": "🚀9-欧歌4K"
+        },
+  
+        {
+            "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
+            "name": "🚀13-南风"
+        },
+  
+  
+    ]
+}
